@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Álef 👋
 
-<!--
-**Alefslvz/Alefslvz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Information Systems student at UNEX.
 
-Here are some ideas to get you started:
+💻 Currently studying:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- HTML
+- CSS
+- JavaScript
+- SQL
+- React 
+
+## 🚀 Featured Projects
+
+- ⚽ FutNewsNow – Football news website
+
+## 🎯 Goals
+
+I'm currently building projects to improve my skills and prepare for my first opportunity as a developer.
+
+## 📫 Contact
+
+- LinkedIn: www.linkedin.com/in/alefsilva4920
