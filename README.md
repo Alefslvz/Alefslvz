@@ -17,7 +17,3 @@
 ## 🎯 Goals
 
 I'm currently building projects to improve my skills and prepare for my first opportunity as a developer.
-
-## 📫 Contact
-
-- LinkedIn: www.linkedin.com/in/alefsilva4920
