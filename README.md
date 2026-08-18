@@ -1,19 +1,15 @@
-# Hi, I'm Álef 👋
+# Hi, I'm Álef 
+Information Systems student at UNEX.
 
-🎓 Information Systems student at UNEX.
-
-💻 Currently studying:
-
+Currently studying:
 - HTML
 - CSS
 - JavaScript
 - SQL
 - React 
 
-## 🚀 Featured Projects
+## Featured Projects
+- FutNewsNow – Football news website
 
-- ⚽ FutNewsNow – Football news website
-
-## 🎯 Goals
-
+## Goals
 I'm currently building projects to improve my skills and prepare for my first opportunity as a developer.
